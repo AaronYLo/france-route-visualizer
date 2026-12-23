@@ -1,6 +1,6 @@
 # france-route-visualizer
 
-An interactive Java desktop app that finds the shortest path between 20 locations on a weighted graph of France, created in March 2025.  Enter two location abbreviations and select **Show Path** to highlight the route on the map and see the distance of each leg and the total distance.
+An interactive Java desktop app that finds the shortest path between 20 locations on a weighted graph of France, created and completed in March 2025.  Enter two location abbreviations and select **Show Path** to highlight the route on the map and see the distance of each leg and the total distance.
 
 ![Demo of the France Route Visualizer](FranceRoute.gif)
 
